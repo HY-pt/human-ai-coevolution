@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this repository when referring to these research notes."
+title: "Human-AI Coevolution"
+authors:
+  - name: "HY-pt（酒心）"
+repository-code: "https://github.com/HY-pt/human-ai-coevolution"
+type: software
+abstract: "Personal open research notes exploring dynamic AGI, human-AI coevolution, data regenerative resilience, and composite intelligence. The contents are exploratory hypotheses and are not validated scientific conclusions."
