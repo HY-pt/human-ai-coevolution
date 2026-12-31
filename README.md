@@ -18,8 +18,9 @@
 
 ## Agent 通信专题
 
-- [从 1G 到 5G，通信强度如何匹配模型能力？](research-notes/2026-12-31-agent-communication-infrastructure.md) · 个人假说与六篇论文的证据边界
+- [从 1G 到 5G，通信强度如何匹配模型能力？](research-notes/2026-12-31-agent-communication-infrastructure.md) · 通信代际、成本与红利期、失败方案的取舍及 16 项研究
 - [通信实验 v0.1](experiments/agent-communication-v0.1.md) · 从工作流复盘到分组对照，尚未启动
+- [通信实验 v0.2](experiments/agent-communication-v0.2.md) · 盲测、失败诊断、淘汰与重新启用，尚未启动
 
 ## 仓库结构
 
